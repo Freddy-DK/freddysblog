@@ -37,13 +37,15 @@ The technology underneath has obviously changed a lot since then, but the ground
 - **One page, multiple frontends.** A page is defined once and shown on Windows, web, tablet and phone, so adding a new frontend didn't mean rewriting all the pages.
 - **Users can personalize** what they see without calling a developer.
 
-For those 20 years, the trend has been to move more and more into the client: Power BI, analysis, reporting, Gantt charts, POS systems and even production floor control.
+For those 20 years, the trend has been to move more and more into the client: Power BI, analysis view, reporting, Gantt charts, POS systems and even a production floor view (never shipped, but we thought it was cool).
 
 ## So - is it time for a refresh?
 
 So - is it time for a refresh? Is it time for a new UI?
 
-Frankly, I don't think so.
+Frankly, I don't think so, Microsoft should spend their efforts in other places.
+
+![No new UI](/assets/images/2026-12-09-the-future-of-the-web-client/2026-12-09-09-58-31.png)
 
 That is not because the Web Client is perfect, and I am not saying that it shouldn't be improved. I just think that the trend is about to turn. Over the coming years, we will see more and more of the tasks, which today are performed in the Web Client, move somewhere else:
 
