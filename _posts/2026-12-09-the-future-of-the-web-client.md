@@ -27,6 +27,8 @@ When MBF was discontinued in 2005, the client team moved to NAV and the MBF Clie
 
 ![Production floor control](/assets/images/2026-12-09-the-future-of-the-web-client/2026-12-09-09-32-55.png)
 
+Needless to say that the RoleTailored Client didn't please all users, especially due to usage scenarios like heads down data entry, which was very common at the time.
+
 This is also why the Web Client was never a new client. When it was added in NAV 2013, it was another frontend on the same architecture, and so were the tablet and phone clients that followed. The same architecture drove the Windows, the web and the mobile clients - and when we said goodbye to the Windows client in 2019, the Web Client became *the* client.
 
 The technology underneath has obviously changed a lot since then, but the ground principles of the Web Client today are the same as the ones we built 20+ years ago:
