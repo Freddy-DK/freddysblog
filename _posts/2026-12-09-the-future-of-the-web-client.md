@@ -98,7 +98,7 @@ Which tasks should be automated? Which tasks should be [delegated to an agent](/
 
 Customers will need guidance on these things, and it is extremely important that the BC partner is ready as a sparring partner for the customer, to help them find the right solution. Larger customers might even want an AI advisor next to the AI implementor to split the two roles, so that the one recommending what to build is not the one getting paid to build it.
 
-More on this in the next blog post.
+More on this in upcoming blog posts.
 
 Enjoy
 
