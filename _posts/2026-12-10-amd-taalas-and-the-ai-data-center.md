@@ -19,9 +19,17 @@ That is a speed measurement for one model in one test. [Taalas says](https://taa
 
 ## What if 90% of the jobs can run on the cheaper model?
 
-Let's use Business Central as an example. A small model might be able to read a routine supplier invoice and turn it into a draft. Business Central can check the vendor, the totals and the purchase order with ordinary code. An invoice that doesn't match, or one that comes with unfamiliar terms, can go to a more capable model or to a person. The model still doesn't get to release a payment.
+There is an interesting example in the 2026 [RouteNLP paper](https://arxiv.org/html/2604.23577v1#S6). In an eight-week customer service pilot, just 9.7% of queries went to the strongest model tier. The two cheapest tiers handled 72%, and the middle tier took the remaining 18.3%. Inference costs were 58% lower than using the top tier for everything, but the share of audited responses rated acceptable fell from 93.8% to 91%. So about 90% of queries bypassed the strongest model in that pilot. That doesn't mean one small model did 90% of the work at the same quality, and it doesn't tell us how much electricity was saved.
 
-Now imagine that, across a real workload, 90 out of every 100 AI tasks can go down the cheap route and meet the same acceptance criteria. That's a what-if, not a claim about what Taalas can do today. And 90% of the tasks doesn't mean 90% of the electricity.
+## What would that look like in Business Central?
+
+In [Which AI Model Should You Use for Which Task?](/2026/08/23/which-model-should-you-use-for-which-task/), I argued that the easier it is to catch a mistake, the cheaper the model you can use. Take a supplier invoice. A small worker model can extract the invoice number, currency and line amounts into a draft. Ordinary Business Central code can check for duplicates, recalculate totals and match the lines against the purchase order and receipt. There is no reason to ask a model to do those checks.
+
+Now suppose the same invoice includes a note about a partial shipment and a credit that was agreed in a separate email. A stronger model might piece together the documents and explain why the amounts don't match. If it can't establish what happened, the invoice goes to a person. Posting and releasing payment still follow the normal approval rules.
+
+You could run nine out of ten **model calls** on the cheap model and still need the strong one to finish that invoice. So I'd measure how many **invoice drafts pass the same checks without calling the stronger model**, as well as how many calls each tier handles. Those numbers tell you different things about the hardware you'll need.
+
+Now imagine 90 out of every 100 complete jobs really can go down the cheap route and meet the same acceptance criteria. That's the scenario I want to explore, not an ERP benchmark or a claim about what Taalas can do today. And 90% of the jobs doesn't mean 90% of the electricity.
 
 Say the 90 routine jobs each use one unit of energy on the GPU, and the ten hard jobs each use ten. That's 190 units. If specialized hardware cuts the energy for the routine jobs by a factor of ten, the same workload now takes 109 units, before any extra routing or checking. That's about 43% less, and the ten hard jobs account for 100 of the 109 units. The numbers are made up, but that's the point: you need to know what each group costs before you can size the data center.
 
