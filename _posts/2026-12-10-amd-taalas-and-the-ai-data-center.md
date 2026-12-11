@@ -15,7 +15,15 @@ If you are building an AI data center today, here is a question worth asking: ho
 
 A GPU can run a different model tomorrow. That flexibility is valuable, but the GPU has to fetch the model's weights from memory as it runs. Taalas built those weights into the silicon for its [HC1 demonstrator](https://taalas.com/products/). The company reports 17,000 tokens per second per user from its version of Llama 3.1 8B.
 
-That is a speed measurement for one model in one test. [Taalas says](https://taalas.com/the-path-to-ubiquitous-ai/) it reduced the precision of the weights and saw some loss of quality compared with its GPU benchmarks. The demo doesn't tell us how much electricity it takes to finish the same job, to the same standard, with real traffic. And if a much better model arrives next month, you can't just load its weights onto that same chip. AMD says it plans to develop systems that use Taalas technology alongside its Instinct GPUs.
+### How fast is 17,000 tokens per second?
+
+At that rate, generating 1,000 tokens would take about **60 milliseconds** once generation is underway. That is per user, not the combined output of a rack serving many people. It also isn't the time from submitting a request to getting a usable answer.
+
+For a sense of scale, in December 2026 Artificial Analysis reported roughly **40 output tokens per second** for [GPT-6.2 Astra](https://artificialanalysis.ai/models/gpt-6-2-astra) and roughly **110** for [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2), both at maximum reasoning effort on their regular APIs. Those numbers vary by provider, service tier and reasoning setting. More importantly, its [API benchmark](https://artificialanalysis.ai/methodology/performance-benchmarking/) counts reasoning tokens and measures from the request to the last token, including the wait before the first one. Taalas is reporting a generation rate for a different model and test. Dividing those figures gives you a sense of the scale, but it doesn't tell you how much sooner the *same job* would finish.
+
+The closer comparison is [Taalas's own Llama 3.1 8B chart](https://taalas.com/the-path-to-ubiquitous-ai/). Taalas reports nearly **10× the per-user speed** of the fastest other result in that comparison. Even there, the company says it used lower-precision weights and saw some quality loss compared with the GPU baselines. So for a Business Central invoice, I'd time from submitting the document until a draft passes the checks, including any tool calls and retries. A model can write faster and still finish the job later.
+
+The demo doesn't tell us how much electricity it takes to finish the same job, to the same standard, with real traffic. And if a much better model arrives next month, you can't just load its weights onto that same chip. AMD says it plans to develop systems that use Taalas technology alongside its Instinct GPUs.
 
 ## What if 90% of the jobs can run on the cheaper model?
 
