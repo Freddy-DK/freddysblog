@@ -51,6 +51,8 @@ So I'd measure how many **statement lines get matched without calling the strong
 
 Now imagine 90 out of every 100 complete jobs really can go down the cheap route and meet the same acceptance criteria. That's the scenario I find interesting, not an ERP benchmark or a claim about what Taalas can do today.
 
+I'm well aware that coding and research probably don't belong in that 90%. When an agent is working through a codebase or a long investigation, I'd still want the most capable frontier model I can get. The 90% I have in mind is routine, high-volume work where a mistake is easy to catch, like those statement lines. Tasks where you really don't want a loose cannon.
+
 Say the 90 routine jobs each use one unit of energy on the GPU, and the ten hard jobs each use ten. That's 190 units. If specialized hardware cuts the energy for the routine jobs by a factor of ten, the same workload now takes 109 units, before any extra routing or checking. That's about 43% less, and the ten hard jobs account for 100 of the 109 units. The numbers are made up, but that's the point: the routine work could shrink to a fraction of the energy, while the hard work stays exactly where it is.
 
 ## Do we need all those data centers?
@@ -68,6 +70,8 @@ But being stuck with the same model could also be an advantage. Anyone who build
 Specialized hardware also only pays off if it stays busy. So the comparison that matters is **energy and cost per task that actually passes**, including idle time, retries and fallbacks, not tokens per second.
 
 So the question may not be whether we need data centers, but whether we're building the right kind. If most AI tasks can be finished by small, fast models, a build-out sized for running everything on frontier-scale GPU capacity may be built on the wrong assumption. What we may need instead is the right hardware in the right places.
+
+I, for one, will definitely be following what AMD does in this area.
 
 Enjoy
 
